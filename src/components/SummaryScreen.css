@@ -1,0 +1,283 @@
+.summary-screen {
+  width: 100%;
+  height: 100vh;
+  max-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.confetti-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.summary-content {
+  position: relative;
+  z-index: 10;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 30px;
+  padding: 2rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  margin: auto;
+}
+
+.summary-title {
+  font-size: 2rem;
+  color: white;
+  margin: 0 0 1.5rem 0;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  font-weight: 700;
+}
+
+.performance-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  backdrop-filter: blur(10px);
+}
+
+.performance-emoji {
+  font-size: 3rem;
+  margin-bottom: 0.75rem;
+}
+
+.performance-level {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.performance-stats {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.score-breakdown {
+  display: flex;
+  justify-content: space-around;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.score-item {
+  flex: 1;
+  min-width: 100px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 1rem 0.75rem;
+  backdrop-filter: blur(10px);
+}
+
+.score-label {
+  display: block;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.score-value {
+  display: block;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.achievements-section {
+  margin-bottom: 1.5rem;
+}
+
+.achievements-title {
+  color: white;
+  font-size: 1.25rem;
+  margin: 0 0 0.75rem 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.achievements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.achievement-badge {
+  background: linear-gradient(135deg, #3AE374 0%, #2ecc71 100%);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(58, 227, 116, 0.4);
+  min-width: 200px;
+  font-size: 0.9rem;
+}
+
+.summary-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.action-button {
+  padding: 0.9rem 2rem;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 140px;
+}
+
+.action-button.primary {
+  background: linear-gradient(135deg, #3AE374 0%, #2ecc71 100%);
+  color: white;
+  box-shadow: 0 8px 30px rgba(58, 227, 116, 0.4);
+}
+
+.action-button.primary:hover {
+  box-shadow: 0 12px 40px rgba(58, 227, 116, 0.6);
+}
+
+.action-button.secondary {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.action-button.secondary:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 640px) {
+  .summary-screen {
+    height: 100vh;
+    height: 100dvh;
+    /* Use dynamic viewport height for mobile */
+    padding: 0.75rem;
+  }
+
+  .summary-content {
+    padding: 1.5rem 1rem;
+    border-radius: 20px;
+  }
+
+  .summary-title {
+    font-size: 1.5rem;
+    margin: 0 0 1rem 0;
+  }
+
+  .performance-card {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .performance-emoji {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .performance-level {
+    font-size: 1.25rem;
+  }
+
+  .performance-stats {
+    font-size: 0.95rem;
+  }
+
+  .score-breakdown {
+    flex-direction: row;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .score-item {
+    flex: 1;
+    min-width: 0;
+    padding: 0.75rem 0.5rem;
+  }
+
+  .score-label {
+    font-size: 0.75rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .score-value {
+    font-size: 1.25rem;
+  }
+
+  .achievements-section {
+    margin-bottom: 1rem;
+  }
+
+  .achievements-title {
+    font-size: 1.1rem;
+    margin: 0 0 0.5rem 0;
+  }
+
+  .achievement-badge {
+    padding: 0.6rem 1rem;
+    min-width: 0;
+    font-size: 0.85rem;
+  }
+
+  .summary-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .action-button {
+    width: 100%;
+    padding: 0.8rem 1.5rem;
+    font-size: 0.95rem;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .summary-content {
+    padding: 1rem 0.75rem;
+  }
+
+  .summary-title {
+    font-size: 1.25rem;
+  }
+
+  .performance-emoji {
+    font-size: 2rem;
+  }
+
+  .performance-level {
+    font-size: 1.1rem;
+  }
+}

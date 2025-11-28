@@ -1,0 +1,55 @@
+.lungs-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+}
+
+.lungs-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 512px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lungs-svg {
+    width: 100%;
+    height: auto;
+    max-width: 512px;
+    max-height: 512px;
+}
+
+.glow-pulse {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(58, 227, 116, 0.2) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+@media (max-width: 640px) {
+    .lungs-container {
+        min-height: 300px;
+    }
+
+    .lungs-svg {
+        max-width: 350px;
+        max-height: 350px;
+    }
+
+    .glow-pulse {
+        width: 400px;
+        height: 400px;
+    }
+}
